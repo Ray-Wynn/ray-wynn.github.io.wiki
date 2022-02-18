@@ -7,6 +7,7 @@ Implemented in data class
 
 **IDataErrorInfo**
 > Provides the functionality to offer custom error information that a user interface can bind to.
+[IDataErrorInfo]()
 
 **INotifyDataErrorInfo**
 > Defines members that data entity classes can implement to provide custom synchronous and asynchronous validation support.
