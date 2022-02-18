@@ -7,13 +7,19 @@ Provides the functionality to offer custom error information that a user interfa
 multiple errors reporting.
 
 **IDataErrorInfo data**
-`internal struct Inventory
-        { // Boilerplate ready to implement IEditableObject interface if required
+Boilerplate coding implementation ready for IEditableObject interface if required
+`
+        internal struct Inventory
+        { 
             internal string Product { get; set; }
             internal int Stock { get; set; }            
         }
-
         Inventory current;
+`
+_current property represents the private backing field_
+
+`
+        
 
         public string Product
         {
