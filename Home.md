@@ -8,8 +8,8 @@ _INotifyDataErrorInfo data entity classes support multiple error reporting, in a
 
 **IDataErrorInfo data**
 
-The following coding creates the private values for the class properties in structure Inventory 
-: do not use **Item** as a structure name to avoid complier name conflicts. 
+The following coding creates the private values for the class properties in structure Inventory. 
+_Do not use **Item** as a structure name to avoid complier name conflicts._ 
 If IEditableObject interface is required this 'boilerplate' style of data property coding simplifies coding.
 
         internal struct Inventory
