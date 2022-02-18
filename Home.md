@@ -10,12 +10,12 @@ multiple errors reporting.
 The following coding implementation creates the private values for the class properties in a structure. 
 If IEditableObject interface is required this 'boilerplate' style of data property coding simplifies coding.
 
-`       internal struct Inventory
-        { 
-            internal string Product { get; set; }
-            internal int Stock { get; set; }            
-        }
-        Inventory current;
+`       `internal struct Inventory`
+        `{ `
+            `internal string Product { get; set; }`
+            `internal int Stock { get; set; }            `
+        `}`
+        `Inventory current;`
 `
 **_current property represents the private backing field_**
 
