@@ -20,7 +20,8 @@ If IEditableObject interface is required this 'boilerplate' style of data proper
 
         Inventory current;
 
-The current Inventory object now represents the private instance of the properties.
+The current Inventory object now contains the private instance of the properties.
+_Implementing IObjectEditableObject interface is greatly simplified if required using this boiler plate construct._
 
         public string Product
         {
