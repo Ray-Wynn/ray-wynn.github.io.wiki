@@ -22,7 +22,7 @@ If IEditableObject interface is required this 'boilerplate' style of data proper
 
 The current Inventory object now represents the private instance of the properties.
 
-        `public string Product
+        public string Product
         {
             get { return current.Product; }
             set
@@ -40,4 +40,4 @@ The current Inventory object now represents the private instance of the properti
                 current.Stock = value;
                 OnPropertyChanged();             
             }
-        }`   
+        } 
