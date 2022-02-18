@@ -18,7 +18,7 @@ If IEditableObject interface is required this 'boilerplate' style of data proper
             internal int Stock { get; set; }
         }
 
-        Inventory current;`
+        Inventory current;
 
 The current Inventory object now represents the private instance of the properties.
 
