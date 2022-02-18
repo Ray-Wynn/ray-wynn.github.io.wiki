@@ -63,7 +63,12 @@ The following class **DataProduct** implements the binding property interface **
             }
         }        
 > 
-_**TIP**_ The following coding creates the private property values in a structure (named Inventory). This significantly simplyfyies the implementation of IEditableObject if required at a later date.
+
+***
+
+_**TIP**_ 
+
+The following coding creates the private property values in a structure (named Inventory). This significantly simplyfyies the implementation of IEditableObject if required at a later date.
 
 > _Avoid using **Item** for the structure name to avoid complier naming conflict._ 
 
