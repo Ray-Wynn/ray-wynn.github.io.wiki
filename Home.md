@@ -4,13 +4,13 @@ Provides the functionality to offer custom error information that a user interfa
 [Example-IDataErrorInfo](https://github.com/Ray-Wynn/Example-IDataErrorInfo)
 **IDataErrorInfo** is a single error reporting validation method that pre-exists **INotifyDataErrorInfo**
 
-_INotifyDataErrorInfo data entity classes support multiple error reporting, in addition to synchronous and asynchronous validation._
+> _INotifyDataErrorInfo data entity classes support multiple error reporting, in addition to synchronous and asynchronous validation._
 
 **IDataErrorInfo data**
+> 
+The following coding creates the private property values in a structure (Inventory), simplyfying IEditableObject implementation if required at a later date.
 
-The following coding creates the private values for the class properties in structure Inventory. 
-_Do not use **Item** as a structure name to avoid complier name conflicts._ 
-If IEditableObject interface is required this 'boilerplate' style of data property coding simplifies coding.
+> _Do not use **Item** for the structure name to avoid complier name conflict._ 
 
         internal struct Inventory
         {
