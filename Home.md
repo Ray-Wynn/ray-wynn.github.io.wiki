@@ -7,7 +7,9 @@ Provides the functionality to offer custom error information that a user interfa
 multiple errors reporting.
 
 **IDataErrorInfo data**
-Boilerplate coding implementation ready for IEditableObject interface if required
+The following coding implementation creates the private values for the class properties in a structure. 
+If IEditableObject interface is required this 'boilerplate' style of data property coding simplifies coding.
+
 `       internal struct Inventory
         { 
             internal string Product { get; set; }
