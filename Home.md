@@ -7,16 +7,19 @@ Provides the functionality to offer custom error information that a user interfa
 multiple errors reporting.
 
 **IDataErrorInfo data**
-The following coding implementation creates the private values for the class properties in a structure. 
+
+The following coding creates the private values for the class properties in structure Inventory 
+: do not use **Item** as a structure name to avoid complier name conflicts. 
 If IEditableObject interface is required this 'boilerplate' style of data property coding simplifies coding.
 
-`       `internal struct Inventory`
-        `{ `
-            `internal string Product { get; set; }`
-            `internal int Stock { get; set; }            `
-        `}`
-        `Inventory current;`
-`
+        internal struct Inventory
+        {
+            internal string Product { get; set; }
+            internal int Stock { get; set; }
+        }
+
+        Inventory current;
+
 **_current property represents the private backing field_**
 
 `       public string Product
