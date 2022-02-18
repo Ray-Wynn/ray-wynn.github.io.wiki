@@ -11,7 +11,8 @@ The following class **DataProduct** implements the binding property interface **
 
     public class DataProduct : INotifyPropertyChanged, IDataErrorInfo
     {     
-Property binding interface  
+### The property changed event INotifyPropertyChanged interface implementation
+
         public event PropertyChangedEventHandler? PropertyChanged;
 
         protected void OnPropertyChanged([CallerMemberName] string propertyName = "")
@@ -19,11 +20,12 @@ Property binding interface
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
         }        
 
-IDataErrorInfo Error property.
+### IDataErrorInfo interface implementation
+**Error property.**
 
         public string Error => string.Empty;
 
-IDataErrorInfo property validation extension.
+**Validation by property name extension.**
 
         public string this[string columnName]
         {
@@ -58,12 +60,11 @@ IDataErrorInfo property validation extension.
 
                 return error;
             }
-        }
-        #endregion
+        }        
 > 
 The following coding creates the private property values in a structure (Inventory), simplyfying IEditableObject implementation if required at a later date.
 
-> _Do not use **Item** for the structure name to avoid complier name conflict._ 
+> _Avoid using **Item** for the structure name to avoid complier naming conflict._ 
 
         internal struct Inventory
         {
