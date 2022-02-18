@@ -20,8 +20,7 @@ The following coding creates the private property values in a structure (Invento
 
         Inventory current;
 
-The current Inventory object now contains the private instance of the properties.
-_Implementing IObjectEditableObject interface is greatly simplified if required using this boiler plate construct._
+current Inventory object now contains the private instance for the properties.
 
         public string Product
         {
