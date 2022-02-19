@@ -106,3 +106,4 @@ The Inventory object named current now contains the private values for use in th
                 OnPropertyChanged();             
             }
         }
+[IDataErrorInfo](wiki/)
