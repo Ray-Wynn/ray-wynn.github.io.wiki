@@ -12,7 +12,9 @@ The following class **DataProduct** implements the binding property interface **
 
     public class DataProduct : INotifyPropertyChanged, IDataErrorInfo
     {     
-### The property changed event INotifyPropertyChanged interface implementation
+### The property changed event INotifyPropertyChanged interface implementation.
+
+This is boilerplate code written succinctly using compiler service [CallerMemberName] (declare **_using System.Runtime.CompilerServices;_**) and C# shorthand invocation of PropertyChanged event.
 
         public event PropertyChangedEventHandler? PropertyChanged;
 
@@ -22,11 +24,15 @@ The following class **DataProduct** implements the binding property interface **
         }        
 
 ### IDataErrorInfo interface implementation
-**Error property.**
+**Error** 
+Gets an error message indicating what is wrong with this object.
 
         public string Error => string.Empty;
 
 **Validation by property name extension.**
+Gets the error message for the property with the given name.
+
+_Note the use of nameof() with property name rather than using the string representation. This allows property renaming without also having to rename string representations. eg. nameof(Fred) = "Fred"_
 
         public string this[string columnName]
         {
@@ -64,11 +70,11 @@ The following class **DataProduct** implements the binding property interface **
         }        
 > 
 
-***
-
 _**TIP**_ 
 
-The following coding creates the private property values in a structure (named Inventory). This significantly simplyfyies the implementation of IEditableObject if required at a later date.
+The following coding creates the private property values in a structure (named Inventory). This significantly simplifies the implementation of IEditableObject if required at a later date for minimal additional effort now.
+
+Keeping the property names identical in the structure and property definitions aids clarity.
 
 > _Avoid using **Item** for the structure name to avoid complier naming conflict._ 
 
@@ -80,7 +86,7 @@ The following coding creates the private property values in a structure (named I
 
         Inventory current;
 
-current Inventory object now contains the private instance for the properties.
+The Inventory object named current now contains the private values for use in the DataProduct property definitions.
 
         public string Product
         {
@@ -100,4 +106,4 @@ current Inventory object now contains the private instance for the properties.
                 current.Stock = value;
                 OnPropertyChanged();             
             }
-        } 
+        }
