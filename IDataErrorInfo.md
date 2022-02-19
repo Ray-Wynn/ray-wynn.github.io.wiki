@@ -1,9 +1,8 @@
 # IDataErrorInfo
-[IDataErrorInfo demonstration project](https://github.com/Ray-Wynn/Example-IDataErrorInfo)
+[Link to IDataErrorInfo demonstration project repository](https://github.com/Ray-Wynn/Example-IDataErrorInfo)
 
-Provides the functionality to offer custom error information that a user interface can bind to.
-[Example-IDataErrorInfo](https://github.com/Ray-Wynn/Example-IDataErrorInfo)
-**IDataErrorInfo** is a single error reporting validation method that pre-exists **INotifyDataErrorInfo**
+**IDataErrorInfo** 
+IDataErrorInfo provides the functionality to offer custom error information that a user interface can bind to. Implementing a single error reporting validation method that pre-exists **INotifyDataErrorInfo**
 
 > _INotifyDataErrorInfo data entity classes support multiple error reporting, in addition to synchronous and asynchronous validation._
 
